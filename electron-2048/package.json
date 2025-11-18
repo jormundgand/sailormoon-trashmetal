@@ -1,0 +1,68 @@
+{
+  "name": "sailor-moon-trashmetal-2048",
+  "version": "1.0.0",
+  "description": "Sailor Moon Trashmetal - 2048 Game with trashmetal industrial rock music",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:mac": "electron-builder --mac",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux"
+  },
+  "keywords": [
+    "2048",
+    "game",
+    "electron",
+    "industrial"
+  ],
+  "author": "Game2048",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.sailormoon.trashmetal2048",
+    "productName": "Sailor Moon Trashmetal",
+    "mac": {
+      "category": "public.app-category.games",
+      "icon": "assets/icon.icns",
+      "target": [
+        "dmg",
+        "zip",
+        "pkg",
+        "mas"
+      ]
+    },
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        "nsis",
+        "portable",
+        "msi",
+        "appx"
+      ]
+    },
+    "linux": {
+      "icon": "assets/icon.png",
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm",
+        "snap",
+        "pacman",
+        "tar.gz"
+      ],
+      "category": "Game"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "index.html",
+      "static/**/*",
+      "assets/**/*"
+    ]
+  }
+}
